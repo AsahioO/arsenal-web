@@ -1,0 +1,36 @@
+{
+  "name": "the-gunners",
+  "private": true,
+  "version": "0.7.0",
+  "description": "THE GUNNERS: homenaje editorial no oficial al Arsenal. Sin afiliación con Arsenal FC.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc -b",
+    "smoke": "node scripts/smoke.mjs",
+    "fpl:sync": "node scripts/fpl-sync.ts",
+    "video": "bash scripts/video.sh"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "5.3.0",
+    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
+    "@fontsource-variable/grenze-gotisch": "5.3.0",
+    "gsap": "3.15.1",
+    "lenis": "1.3.30",
+    "vue": "3.5.47",
+    "vue-router": "5.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@vitejs/plugin-vue": "6.1.1",
+    "@vue/tsconfig": "0.9.1",
+    "typescript": "6.0.3",
+    "vite": "8.4.1",
+    "vue-tsc": "3.3.14"
+  }
+}

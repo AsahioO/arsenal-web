@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#151515" />
+    <meta name="description" content="THE GUNNERS: homenaje editorial no oficial al Arsenal. Sin afiliación con Arsenal FC." />
+    <title>THE GUNNERS</title>
+    <!-- Sin favicon hasta la Fase 8; evita la petición 404 a /favicon.ico. -->
+    <link rel="icon" href="data:," />
+    <!-- Solo se precarga la display (DESIGN.md §4). Vite la versiona en el build: misma URL que usa fonts.css. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
