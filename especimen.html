@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE GUNNERS: espécimen de paleta y tipografía</title>
+<!-- ponytail: Google Fonts solo para el espécimen; en la Fase 2 se autohospedan vía @fontsource (DESIGN.md §4) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Atkinson+Hyperlegible+Next:wght@200..800&family=Grenze+Gotisch:wght@100..900&display=swap">
+<style>
+:root {
+  --c-red: #DB0007; --c-red-deep: #9C001B; --c-blue: #063672;
+  --c-ivory: #F5F1E9; --c-black: #151515;
+  --c-ivory-muted: #A4A29D; --c-black-muted: #545350;
+  --c-line-dark: rgb(245 241 233 / .16); --c-line-light: rgb(21 21 21 / .14);
+
+  --f-display: "Archivo", "Arial Narrow", sans-serif;
+  --f-text: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --f-gothic: "Grenze Gotisch", serif;
+
+  --fs-mega: clamp(6rem, 1.6rem + 18.8vw, 18.5rem);
+  --fs-display: clamp(3.75rem, 1.5rem + 9.6vw, 10rem);
+  --fs-h2: clamp(2.5rem, 1.6rem + 3.8vw, 5rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --fs-lead: clamp(1.1875rem, 1.05rem + 0.6vw, 1.5rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+  --fs-small: 0.875rem;
+
+  --margin: 20px; --gutter: 16px; --cols: 4;
+  --section-y: clamp(6rem, 4rem + 8vw, 12rem);
+  --ease-curtain: cubic-bezier(.77, 0, .175, 1);
+  --ease-reveal: cubic-bezier(.16, 1, .3, 1);
+}
+@media (min-width: 768px)  { :root { --margin: 40px; --gutter: 24px; --cols: 8; } }
+@media (min-width: 1024px) { :root { --margin: 56px; --cols: 12; } }
+@media (min-width: 1440px) { :root { --margin: 80px; --gutter: 32px; } }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; border-radius: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font: 400 var(--fs-body)/1.55 var(--f-text); background: var(--c-black); color: var(--c-ivory); overflow-x: hidden; }
+
+.d { font-family: var(--f-display); font-weight: 900; font-variation-settings: "wdth" 62; text-transform: uppercase; line-height: .86; letter-spacing: -0.005em; }
+.num { font-variant-numeric: tabular-nums lining-nums; }
+.small { font-size: var(--fs-small); line-height: 1.4; }
+
+.grid { display: grid; grid-template-columns: repeat(var(--cols), 1fr); column-gap: var(--gutter); padding-inline: var(--margin); }
+.dark  { background: var(--c-black); color: var(--c-ivory); }
+.light { background: var(--c-ivory); color: var(--c-black); }
+.blue  { background: var(--c-blue); color: var(--c-ivory); }
+.dark .muted { color: var(--c-ivory-muted); }
+.light .muted { color: var(--c-black-muted); }
+section { padding-block: var(--section-y); overflow: hidden; }
+
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.dark :focus-visible, .blue :focus-visible { outline-color: var(--c-ivory); }
+.light :focus-visible { outline-color: var(--c-black); }
+
+/* nav */
+.nav { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 18px var(--margin); background: var(--c-black); border-bottom: 1px solid var(--c-line-dark); }
+.nav .d { font-size: 1.75rem; }
+
+/* botones y enlaces */
+.btn { font: 600 1rem/1 var(--f-text); padding: 16px 24px; border: 1px solid transparent; cursor: pointer; position: relative; overflow: hidden; isolation: isolate; transition: transform .2s; }
+.btn:active { transform: scale(.97); }
+.btn-primary { background: var(--c-red); color: var(--c-ivory); }
+.btn-primary::before { content: ""; position: absolute; inset: 0; background: var(--c-red-deep); transform: scaleY(0); transform-origin: bottom; transition: transform .45s var(--ease-reveal); z-index: -1; }
+.btn-primary:hover::before { transform: scaleY(1); }
+.btn-secondary { background: transparent; color: inherit; border-color: currentColor; transition: background-color .2s, color .2s, transform .2s; }
+.dark .btn-secondary:hover { background: var(--c-ivory); color: var(--c-black); }
+.light .btn-secondary:hover { background: var(--c-black); color: var(--c-ivory); }
+.link { color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) no-repeat right bottom / 0 1px; transition: background-size .45s var(--ease-reveal); padding-bottom: 2px; }
+.link:hover, .link:focus-visible { background-position: left bottom; background-size: 100% 1px; }
+
+/* hero */
+.hero { padding-block: clamp(4rem, 10vw, 9rem) clamp(3rem, 6vw, 6rem); }
+.hero h1 { grid-column: 1 / -1; font-size: min(var(--fs-mega), 20vw); white-space: nowrap; margin-left: -0.04em; line-height: .98; }
+.line { display: block; overflow: hidden; padding-top: .14em; margin-top: -.14em; padding-bottom: .02em; }
+.line > span { display: block; }
+.hero .lead { grid-column: 1 / -1; font-size: var(--fs-lead); line-height: 1.4; max-width: 34ch; margin-top: 3rem; }
+.hero .meta { grid-column: 1 / -1; margin-top: 2rem; align-self: end; }
+@media (min-width: 1024px) {
+  .hero .lead { grid-column: 1 / 6; }
+  .hero .meta { grid-column: 9 / 13; margin-top: 0; }
+}
+
+h2.d { font-size: var(--fs-display); grid-column: 1 / -1; margin-bottom: clamp(3rem, 6vw, 6rem); }
+.intro { grid-column: 1 / -1; max-width: 46ch; margin-bottom: 4rem; }
+@media (min-width: 1024px) { .intro { grid-column: 7 / 13; margin-top: -4rem; } }
+
+/* paleta */
+.swatches { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: var(--gutter); }
+.sw { padding: 20px; display: flex; flex-direction: column; justify-content: space-between; min-height: 220px; }
+.sw b { font-family: var(--f-display); font-weight: 900; font-variation-settings: "wdth" 62; font-size: clamp(2rem, 1rem + 2.4vw, 3.5rem); line-height: .9; text-transform: uppercase; }
+.sw dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 16px; font-size: var(--fs-small); line-height: 1.4; margin-top: 2rem; }
+.sw dt { font-weight: 600; }
+.sw-red   { grid-column: 1 / -1; min-height: 360px; background: var(--c-red); color: var(--c-ivory); }
+.sw-deep  { grid-column: span 2; background: var(--c-red-deep); color: var(--c-ivory); }
+.sw-blue  { grid-column: span 2; background: var(--c-blue); color: var(--c-ivory); }
+.sw-black { grid-column: span 2; background: var(--c-black); color: var(--c-ivory); }
+.sw-ivory { grid-column: span 2; background: var(--c-ivory); color: var(--c-black); outline: 1px solid var(--c-line-light); outline-offset: -1px; }
+@media (min-width: 768px) {
+  .sw-red { grid-column: 1 / 6; grid-row: span 2; }
+  .sw-deep, .sw-blue, .sw-black, .sw-ivory { grid-column: span 3; }
+  .sw-deep, .sw-black { grid-column-start: 6; }
+}
+@media (min-width: 1024px) {
+  .sw-red { grid-column: 1 / 7; min-height: 520px; }
+  .sw-deep, .sw-black { grid-column: 7 / 10; }
+  .sw-blue, .sw-ivory { grid-column: 10 / 13; }
+}
+
+.ratio { grid-column: 1 / -1; margin-top: clamp(4rem, 8vw, 8rem); }
+.ratio h3 { font-size: var(--fs-h3); font-weight: 700; line-height: 1.15; margin-bottom: 1.5rem; }
+.ratio-bar { display: flex; height: 72px; }
+.ratio-bar > div { display: flex; align-items: flex-end; padding: 10px 12px; font-size: var(--fs-small); }
+.ratio-legend { margin-top: .75rem; max-width: 66ch; }
+
+.contrast { grid-column: 1 / -1; margin-top: clamp(4rem, 8vw, 8rem); }
+.contrast h3 { font-size: var(--fs-h3); font-weight: 700; line-height: 1.15; margin-bottom: 1.5rem; }
+.pair { display: grid; grid-template-columns: 1fr; gap: 8px 24px; padding: 20px; align-items: baseline; }
+.pair + .pair { margin-top: 2px; }
+.pair .sample-l { font-family: var(--f-display); font-weight: 900; font-variation-settings: "wdth" 62; text-transform: uppercase; font-size: 2.5rem; line-height: 1; }
+.pair .r { font-size: 1.75rem; font-family: var(--f-display); font-weight: 800; font-variation-settings: "wdth" 75; }
+@media (min-width: 768px) { .pair { grid-template-columns: 12rem 1fr 1fr 8rem; } .pair .r { text-align: right; } }
+
+/* tipografía */
+.specimen { grid-column: 1 / -1; padding-block: 3rem; border-top: 1px solid var(--c-line-dark); }
+.specimen + .specimen { margin-top: 3rem; }
+.spec-head { display: grid; gap: 1rem; margin-bottom: 2.5rem; }
+.spec-head h3 { font-size: var(--fs-h3); font-weight: 700; line-height: 1.15; }
+@media (min-width: 1024px) { .spec-head { grid-template-columns: 5fr 7fr; } }
+.glyphs { font-size: clamp(2.5rem, 1rem + 5vw, 6rem); overflow-wrap: anywhere; }
+
+.axis { display: grid; gap: 1.5rem; margin-top: 3rem; }
+.axis-sample { font-size: var(--fs-display); white-space: nowrap; overflow: hidden; }
+.axis label { display: flex; gap: 1rem; align-items: center; font-size: var(--fs-small); flex-wrap: wrap; }
+.axis input[type=range] { width: min(28rem, 100%); accent-color: var(--c-red); }
+
+.scale { list-style: none; padding: 0; }
+.scale li { display: grid; grid-template-columns: 1fr; gap: .25rem 2rem; padding-block: 1.25rem; border-bottom: 1px solid var(--c-line-dark); align-items: baseline; }
+@media (min-width: 1024px) { .scale li { grid-template-columns: 16rem 1fr; } }
+.scale .tok { font-size: var(--fs-small); color: var(--c-ivory-muted); }
+.scale .tok b { color: var(--c-ivory); font-weight: 600; display: block; }
+.scale .s-mega { font-size: var(--fs-mega); white-space: nowrap; }
+.scale .s-display { font-size: var(--fs-display); white-space: nowrap; }
+.scale .s-h2 { font-size: var(--fs-h2); }
+.scale .s-h3 { font-size: var(--fs-h3); font-weight: 700; line-height: 1.15; }
+.scale .s-lead { font-size: var(--fs-lead); line-height: 1.4; max-width: 40ch; }
+.scale .s-body { max-width: 66ch; }
+.scale .s-small { font-size: var(--fs-small); line-height: 1.4; }
+
+.text-sample { display: grid; gap: 2rem; }
+.text-sample .lead { font-size: var(--fs-lead); line-height: 1.4; max-width: 40ch; }
+.text-sample p:not(.lead) { max-width: 66ch; }
+.weights { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; font-size: var(--fs-h3); }
+
+/* gótica */
+.gothic-wrap { padding-block: var(--section-y); }
+.gothic-wrap .year { grid-column: 1 / -1; font-size: var(--fs-display); }
+.gothic-wrap .g { grid-column: 1 / -1; font-family: var(--f-gothic); font-weight: 600; font-size: clamp(3.5rem, 1.5rem + 8vw, 9rem); line-height: 1; margin-top: 1rem; }
+.gothic-wrap .note { grid-column: 1 / -1; max-width: 52ch; margin-top: 3rem; }
+@media (min-width: 1024px) {
+  .gothic-wrap .year { grid-column: 1 / 7; }
+  .gothic-wrap .g { grid-column: 3 / 13; }
+  .gothic-wrap .note { grid-column: 7 / 12; }
+}
+
+/* reloj */
+.clock .data { grid-column: 1 / -1; display: grid; gap: .25rem; margin-bottom: 3rem; }
+.clock .data strong { font-size: var(--fs-h3); line-height: 1.15; }
+.clock .digits { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: .06em; font-size: clamp(4rem, 0.5rem + 12vw, 13.5rem); }
+.clock .unit { display: grid; gap: .75rem; }
+.clock .unit .d { color: var(--c-red); }
+.clock .unit .small { font-size: var(--fs-small); color: var(--c-ivory-muted); }
+.clock .sep { color: var(--c-ivory-muted); }
+.tag { display: inline-block; border: 1px solid currentColor; padding: 2px 8px; font-size: var(--fs-small); font-weight: 600; }
+@media (min-width: 1024px) { .clock .data { grid-column: 1 / 4; margin-bottom: 0; align-self: end; } .clock .digits { grid-column: 4 / 13; } }
+
+/* plantilla */
+.squad-wrap { grid-column: 1 / -1; position: relative; }
+.squad { list-style: none; padding: 0; }
+.squad li { border-bottom: 1px solid var(--c-line-dark); }
+.squad a { display: grid; grid-template-columns: 3.5rem 1fr; gap: .5rem 1.5rem; align-items: baseline; padding-block: 1rem; color: inherit; text-decoration: none; transition: opacity .45s var(--ease-reveal); }
+.squad .n { font-size: var(--fs-h3); color: var(--c-ivory-muted); transition: color .2s; }
+.squad .name { font-size: var(--fs-h2); }
+.squad .pos { grid-column: 2; font-size: var(--fs-small); color: var(--c-ivory-muted); }
+@media (min-width: 1024px) {
+  .squad a { grid-template-columns: 5rem 1fr 16rem; }
+  .squad .pos { grid-column: auto; text-align: right; }
+}
+.squad:has(a:hover, a:focus-visible) a:not(:hover, :focus-visible) { opacity: .35; }
+.squad a:hover .n, .squad a:focus-visible .n { color: var(--c-red); }
+.portrait { display: none; }
+@media (min-width: 1024px) and (hover: hover) {
+  .portrait { display: flex; position: absolute; right: 18rem; top: 0; width: 16rem; aspect-ratio: 4 / 5; background: var(--c-black); border: 1px solid var(--c-line-dark); align-items: flex-end; justify-content: flex-end; padding: 12px; font-size: 14rem; color: var(--c-red); pointer-events: none; clip-path: inset(100% 0 0 0); transition: clip-path .45s var(--ease-reveal), top .45s var(--ease-reveal); }
+  .portrait.on { clip-path: inset(0); }
+}
+.squad-note { grid-column: 1 / -1; margin-top: 1.5rem; }
+
+/* interacción */
+.ui-row { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 1.5rem 2rem; align-items: center; }
+.ui-note { grid-column: 1 / -1; margin-top: 2rem; max-width: 60ch; }
+
+/* footer */
+footer { padding: var(--section-y) 0 0; overflow: hidden; }
+footer .row { display: flex; flex-wrap: wrap; gap: 1rem 3rem; justify-content: space-between; padding-inline: var(--margin); }
+footer .giant { font-size: 18.4vw; white-space: nowrap; line-height: .78; margin-top: 4rem; margin-bottom: -0.12em; padding-left: calc(var(--margin) - .04em); }
+
+/* cortina */
+.curtain { position: fixed; inset: 0; background: var(--c-red); z-index: 100; transform: scaleY(0); transform-origin: bottom; pointer-events: none; display: flex; align-items: center; padding: var(--margin); }
+.curtain span { font-size: var(--fs-display); color: var(--c-ivory); opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <span class="d">The Gunners</span>
+  <button class="btn btn-primary" id="play-curtain" type="button">Ver la cortina</button>
+</header>
+
+<main>
+<section class="hero dark grid" aria-labelledby="t-hero">
+  <h1 class="d" id="t-hero">
+    <span class="line"><span>Más allá</span></span>
+    <span class="line"><span>del fútbol</span></span>
+  </h1>
+  <p class="lead">Espécimen de paleta y tipografía de la dirección «Mármol y Grada». Todo lo que ves aquí usa los tokens de DESIGN.md.</p>
+  <p class="meta small muted">Fase 1, versión 1<br>Pendiente de aprobación<br>Al cargar, el titular se comprime con el eje de ancho de 100 a 62</p>
+</section>
+
+<section class="light grid" aria-labelledby="t-paleta">
+  <h2 class="d" id="t-paleta">Paleta</h2>
+  <p class="intro">Cinco colores, un rol cada uno. El rojo es la cortina y lo importante; el azul solo vive en Legado; negro y marfil marcan los capítulos.</p>
+
+  <div class="swatches">
+    <div class="sw sw-red">
+      <b>Arsenal Red</b>
+      <dl><dt>Token</dt><dd>--c-red</dd><dt>Hex</dt><dd>#DB0007</dd><dt>Rol</dt><dd>La cortina, botón primario, dorsales, estado activo</dd></dl>
+    </div>
+    <div class="sw sw-deep">
+      <b>Deep Red</b>
+      <dl><dt>Token</dt><dd>--c-red-deep</dd><dt>Hex</dt><dd>#9C001B</dd><dt>Rol</dt><dd>Hover y pressed, sombra del duotono</dd></dl>
+    </div>
+    <div class="sw sw-blue">
+      <b>Arsenal Blue</b>
+      <dl><dt>Token</dt><dd>--c-blue</dd><dt>Hex</dt><dd>#063672</dd><dt>Rol</dt><dd>Solo Legado</dd></dl>
+    </div>
+    <div class="sw sw-black">
+      <b>Almost Black</b>
+      <dl><dt>Token</dt><dd>--c-black</dd><dt>Hex</dt><dd>#151515</dd><dt>Rol</dt><dd>Fondo oscuro, texto sobre claro</dd></dl>
+    </div>
+    <div class="sw sw-ivory">
+      <b>Warm Ivory</b>
+      <dl><dt>Token</dt><dd>--c-ivory</dd><dt>Hex</dt><dd>#F5F1E9</dd><dt>Rol</dt><dd>Fondo claro, texto sobre oscuro</dd></dl>
+    </div>
+  </div>
+
+  <div class="ratio">
+    <h3>Proporción por pantalla</h3>
+    <div class="ratio-bar" role="img" aria-label="60% fondo, 30% fotografía, 10% rojo">
+      <div style="flex:60; background:var(--c-black); color:var(--c-ivory)">Fondo 60%</div>
+      <div style="flex:30; background:repeating-linear-gradient(135deg, #8a8783 0 2px, #b9b5ae 2px 10px); color:var(--c-black)">Foto 30%</div>
+      <div style="flex:10; background:var(--c-red); color:var(--c-ivory)">10%</div>
+    </div>
+    <p class="ratio-legend small muted">Si una pantalla tiene más de un 10% de rojo y no es la cortina, sobra rojo.</p>
+  </div>
+
+  <div class="contrast">
+    <h3>Contraste WCAG calculado</h3>
+    <div class="pair" style="background:var(--c-black); color:var(--c-ivory)"><span class="small">Marfil sobre negro</span><span class="sample-l">Arsenal</span><span>Texto de cuerpo legible</span><span class="r num">16,21</span></div>
+    <div class="pair" style="background:var(--c-blue); color:var(--c-ivory)"><span class="small">Marfil sobre azul</span><span class="sample-l">Legado</span><span>Texto de cuerpo legible</span><span class="r num">10,48</span></div>
+    <div class="pair" style="background:var(--c-red-deep); color:var(--c-ivory)"><span class="small">Marfil sobre rojo profundo</span><span class="sample-l">Hover</span><span>Texto de cuerpo legible</span><span class="r num">7,67</span></div>
+    <div class="pair" style="background:var(--c-black); color:var(--c-ivory-muted)"><span class="small">Marfil atenuado sobre negro</span><span class="sample-l">Secundario</span><span>Texto secundario #A4A29D</span><span class="r num">7,16</span></div>
+    <div class="pair" style="background:var(--c-ivory); color:var(--c-black-muted); outline:1px solid var(--c-line-light); outline-offset:-1px"><span class="small">Negro atenuado sobre marfil</span><span class="sample-l">Secundario</span><span>Texto secundario #545350</span><span class="r num">6,83</span></div>
+    <div class="pair" style="background:var(--c-red); color:var(--c-ivory)"><span class="small">Marfil sobre rojo: la cortina</span><span class="sample-l">Cortina</span><span>Texto de cuerpo legible (AA)</span><span class="r num">4,64</span></div>
+    <div class="pair" style="background:var(--c-black); color:var(--c-red)"><span class="small" style="color:var(--c-ivory-muted)">Rojo sobre negro, solo texto grande</span><span class="sample-l">14</span><span class="small" style="color:var(--c-ivory-muted)">Nunca para cuerpo de texto</span><span class="r num">3,49</span></div>
+  </div>
+</section>
+
+<section class="dark grid" aria-labelledby="t-tipo">
+  <h2 class="d" id="t-tipo">Tipografía</h2>
+  <p class="intro muted">Estas tres fuentes cumplen los mismos papeles: grada, comunidad y cultura.</p>
+
+  <div class="specimen">
+    <div class="spec-head">
+      <h3>Archivo Variable<br><span class="muted small">Display: sustituye a Northbank</span></h3>
+      <p class="muted">Mayúsculas, ancho 62, peso 900, interlineado .86. Titulares, nombres, dorsales y el reloj.</p>
+    </div>
+    <p class="d glyphs">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>ÁÉÍÓÚÜ 0123456789</p>
+    <div class="axis">
+      <p class="d axis-sample" id="axis-sample">Highbury 1913</p>
+      <label>Ancho <input type="range" id="wdth" min="62" max="125" value="62" aria-describedby="wdth-val"> <output id="wdth-val" class="num">62</output></label>
+      <label>Peso <input type="range" id="wght" min="100" max="900" step="100" value="900"> <output id="wght-val" class="num">900</output></label>
+    </div>
+  </div>
+
+  <div class="specimen">
+    <div class="spec-head">
+      <h3>Escala fluida<br><span class="muted small">De 375 a 1440 px de ancho</span></h3>
+      <p class="muted">Cambia el tamaño de la ventana para ver cómo se ajusta cada token.</p>
+    </div>
+    <ul class="scale">
+      <li><span class="tok"><b>--fs-mega</b>6 a 18,5 rem</span><span class="d s-mega">El reloj</span></li>
+      <li><span class="tok"><b>--fs-display</b>3,75 a 10 rem</span><span class="d s-display">La plantilla</span></li>
+      <li><span class="tok"><b>--fs-h2</b>2,5 a 5 rem</span><span class="d s-h2">Bukayo Saka</span></li>
+      <li><span class="tok"><b>--fs-h3</b>1,5 a 2,25 rem</span><span class="s-h3">La noche en que Highbury dijo adiós</span></li>
+      <li><span class="tok"><b>--fs-lead</b>1,19 a 1,5 rem</span><span class="s-lead">Una entradilla que abre la historia y deja ganas de seguir leyendo.</span></li>
+      <li><span class="tok"><b>--fs-body</b>1 a 1,125 rem</span><span class="s-body">El cuerpo de texto se compone en Atkinson Hyperlegible Next a 66 caracteres como máximo por línea, con un interlineado de 1,55 para que la lectura larga sea cómoda.</span></li>
+      <li><span class="tok"><b>--fs-small</b>0,875 rem</span><span class="s-small muted">Pie de foto y metadatos de una imagen.</span></li>
+    </ul>
+  </div>
+
+  <div class="specimen">
+    <div class="spec-head">
+      <h3>Atkinson Hyperlegible Next<br><span class="muted small">Texto: sustituye a Chapman</span></h3>
+      <p class="muted">Humanista, sentence case, diseñada para la legibilidad. Cuerpo, interfaz y metadatos.</p>
+    </div>
+    <div class="text-sample">
+      <p class="lead">Durante noventa y tres años, el norte de Londres tuvo un templo de mármol en Avenell Road.</p>
+      <p>Las letras distinguibles importan: la I mayúscula, la l minúscula y el 1 no se confunden, ni tampoco la O y el 0. En una ficha llena de dorsales, fechas y marcadores, esa claridad es la diferencia entre leer y adivinar. Ñandú, pingüino, acción.</p>
+      <div class="weights"><span style="font-weight:300">Ligera 300</span><span style="font-weight:400">Regular 400</span><span style="font-weight:600">Seminegra 600</span><span style="font-weight:800">Negra 800</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="gothic-wrap blue grid" aria-labelledby="t-gotica">
+  <p class="d year num">1913–2006</p>
+  <h2 class="g" id="t-gotica">Highbury</h2>
+  <p class="note">Grenze Gotisch sustituye a Rocastle. Es un acento, no un estilo: solo en Legado, a 48 px o más, una vez por pantalla y nunca en párrafos, botones ni navegación. El azul también es exclusivo de esta sección.</p>
+</section>
+
+<section class="clock dark grid" aria-labelledby="t-reloj">
+  <div class="data">
+    <h2 class="small muted" id="t-reloj">Próximo partido</h2>
+    <strong>Arsenal<br>contra rival</strong>
+    <span class="muted">Competición<br>Fecha y estadio</span>
+    <span><span class="tag">Dato de muestra</span></span>
+  </div>
+  <div class="digits" id="digits">
+    <span class="unit"><span class="d num">04</span><span class="small">días</span></span><span class="d sep" aria-hidden="true">:</span>
+    <span class="unit"><span class="d num">12</span><span class="small">horas</span></span><span class="d sep" aria-hidden="true">:</span>
+    <span class="unit"><span class="d num">37</span><span class="small">minutos</span></span><span class="d sep" aria-hidden="true">:</span>
+    <span class="unit"><span class="d num">09</span><span class="small">segundos</span></span>
+  </div>
+</section>
+
+<section class="dark grid" aria-labelledby="t-plantilla" style="padding-top:0">
+  <h2 class="d" id="t-plantilla">Leyendas</h2>
+  <div class="squad-wrap">
+  <ul class="squad" id="squad">
+    <li><a href="#" data-n="14"><span class="d n num">14</span><span class="d name">Thierry Henry</span><span class="pos">Delantero<br>Francia</span></a></li>
+    <li><a href="#" data-n="10"><span class="d n num">10</span><span class="d name">Dennis Bergkamp</span><span class="pos">Delantero<br>Países Bajos</span></a></li>
+    <li><a href="#" data-n="4"><span class="d n num">4</span><span class="d name">Patrick Vieira</span><span class="pos">Centrocampista<br>Francia</span></a></li>
+    <li><a href="#" data-n="6"><span class="d n num">6</span><span class="d name">Tony Adams</span><span class="pos">Defensa<br>Inglaterra</span></a></li>
+    <li><a href="#" data-n="7"><span class="d n num">7</span><span class="d name">David Rocastle</span><span class="pos">Centrocampista<br>Inglaterra</span></a></li>
+  </ul>
+  <div class="portrait d num" id="portrait" aria-hidden="true">14</div>
+  </div>
+  <p class="squad-note small muted">Muestra de composición: lista tipográfica con hover. En desktop, al pasar el ratón o tabular, aparece el retrato tipográfico con el dorsal. Los datos reales se verifican en la Fase 4.</p>
+</section>
+
+<section class="light grid" aria-labelledby="t-ui">
+  <h2 class="d" id="t-ui">Interacción</h2>
+  <div class="ui-row">
+    <button class="btn btn-primary" type="button">Comprar entradas</button>
+    <button class="btn btn-secondary" type="button">Ver la plantilla</button>
+    <a class="link" href="#t-ui">Leer la historia completa</a>
+  </div>
+  <p class="ui-note muted">Pulsa Tab para ver el foco: un contorno de 2 px con 3 px de separación, siempre visible y sin animar. Al pulsar un botón, se reduce a escala .97.</p>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="row small muted">
+    <span>Homenaje no oficial. Sin afiliación con Arsenal FC.</span>
+    <span>Fuentes: Archivo, Atkinson Hyperlegible Next y Grenze Gotisch</span>
+  </div>
+  <p class="d giant" aria-hidden="true">The Gunners</p>
+</footer>
+
+<div class="curtain d" id="curtain" aria-hidden="true"><span>The Gunners</span></div>
+
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const EASE_CURTAIN = 'cubic-bezier(.77, 0, .175, 1)';
+const EASE_REVEAL = 'cubic-bezier(.16, 1, .3, 1)';
+
+// Hero: líneas desde la máscara + eje de ancho 100 a 62 (MOTION.md §3B)
+if (!reduce) {
+  document.fonts.ready.then(() => {
+    document.querySelectorAll('.hero .line > span').forEach((el, i) => {
+      el.animate(
+        [{ transform: 'translateY(100%)', fontVariationSettings: '"wdth" 100' },
+         { transform: 'translateY(0)', fontVariationSettings: '"wdth" 62' }],
+        { duration: 1100, delay: i * 80, easing: EASE_REVEAL, fill: 'backwards' });
+    });
+  });
+}
+
+// Cortina: sube desde abajo y sale por arriba (MOTION.md §3A)
+const curtain = document.getElementById('curtain');
+const word = curtain.querySelector('span');
+document.getElementById('play-curtain').addEventListener('click', async () => {
+  if (reduce) {
+    await curtain.animate([{ opacity: 0, transform: 'none' }, { opacity: 1, transform: 'none' }, { opacity: 0, transform: 'none' }], { duration: 400 }).finished;
+    return;
+  }
+  curtain.style.transformOrigin = 'bottom';
+  await curtain.animate([{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }], { duration: 550, easing: EASE_CURTAIN, fill: 'forwards' }).finished;
+  await word.animate([{ opacity: 0 }, { opacity: 1 }, { opacity: 1 }, { opacity: 0 }], { duration: 700 }).finished;
+  curtain.style.transformOrigin = 'top';
+  await curtain.animate([{ transform: 'scaleY(1)' }, { transform: 'scaleY(0)' }], { duration: 550, easing: EASE_CURTAIN, fill: 'forwards' }).finished;
+});
+
+// Ejes de Archivo en vivo
+const sample = document.getElementById('axis-sample');
+const wdth = document.getElementById('wdth'), wght = document.getElementById('wght');
+const updateAxes = () => {
+  sample.style.fontVariationSettings = `"wdth" ${wdth.value}`;
+  sample.style.fontWeight = wght.value;
+  document.getElementById('wdth-val').value = wdth.value;
+  document.getElementById('wght-val').value = wght.value;
+};
+wdth.addEventListener('input', updateAxes);
+wght.addEventListener('input', updateAxes);
+
+// Reloj de muestra: objetivo ficticio a 4 días 12 h vista
+const target = Date.now() + ((4 * 24 + 12) * 3600 + 37 * 60 + 9) * 1000;
+const parts = document.querySelectorAll('#digits .unit .d');
+setInterval(() => {
+  let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+  [86400, 3600, 60, 1].forEach((u, i) => { parts[i].textContent = String(Math.floor(s / u)).padStart(2, '0'); s %= u; });
+}, 1000);
+
+// Retrato tipográfico de la lista (solo desktop con hover; CSS lo oculta en el resto)
+const portrait = document.getElementById('portrait');
+const squad = document.getElementById('squad');
+const show = (a) => {
+  portrait.textContent = a.dataset.n;
+  portrait.style.top = `${a.parentElement.offsetTop - 40}px`;
+  portrait.classList.add('on');
+};
+squad.querySelectorAll('a').forEach((a) => {
+  a.addEventListener('mouseenter', () => show(a));
+  a.addEventListener('focus', () => show(a));
+  a.addEventListener('click', (e) => e.preventDefault());
+});
+squad.addEventListener('mouseleave', () => portrait.classList.remove('on'));
+squad.addEventListener('focusout', (e) => { if (!squad.contains(e.relatedTarget)) portrait.classList.remove('on'); });
+</script>
+</body>
+</html>
