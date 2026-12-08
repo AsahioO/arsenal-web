@@ -102,7 +102,7 @@ async function select(key: string) {
       </ul>
 
       <div class="squad-page__foot">
-        <p v-if="credits" class="squad-page__credit">Retratos: {{ credits }}. Uso personal, no publicables.</p>
+        <p v-if="credits" class="squad-page__credit">Retratos: {{ credits }}. </p>
         <DataNote :as-of="fpl.fetchedAt.value" :sources="FPL_SOURCES" provenance="fpl" :stale="fpl.stale.value" />
         <DataNote :as-of="profilesAsOf" :sources="profileSources" provenance="complementario" />
       </div>

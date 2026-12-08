@@ -208,7 +208,7 @@ Hay un punto auxiliar en 480px solo para ajustes tipográficos menores. La imple
   - Nunca se recorta un rostro por la frente en 4:5.
 - **Créditos** (`ImageCaption`):
   - Commons: autor y licencia enlazados.
-  - Resto: «Foto: {crédito}», y «Uso personal, no publicable» si `publishable: false`.
+  - Resto: «Foto: {crédito}», 
   - En rejillas, el crédito va una vez al pie de la sección (`hideCredit`).
 - **Inventario de bloqueos para publicar (Fase 8):**
   - Las fotos de Flickr oficial de la Home que siguen en uso: estadio vacío y vestuario (el hero ya usa un vídeo de Pexels, publicable).

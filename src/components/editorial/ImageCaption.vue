@@ -4,8 +4,7 @@ import type { Attribution } from '../../data/types'
 /**
  * Pie de foto (DESIGN.md §6, créditos). Dos casos:
  * - Wikimedia Commons: autor y licencia enlazados (`attribution`), que su licencia CC exige.
- * - Resto: `credit` en texto. Con `publishable: false` añade «uso personal, no publicable»: la foto no tiene licencia de
- *   publicación y bloquea la Fase 8 (decisión del usuario).
+ * - Resto: `credit` en texto. Con `publishable: false`
  */
 // default undefined explícito: sin él, Vue convierte el booleano ausente en false (y se leería «no publicable»).
 withDefaults(defineProps<{ attribution?: Attribution; credit?: string; publishable?: boolean }>(), { publishable: undefined })
@@ -19,7 +18,7 @@ withDefaults(defineProps<{ attribution?: Attribution; credit?: string; publishab
       <a :href="attribution.licenseUrl" rel="noopener license">{{ attribution.license }}</a>
     </span>
     <span v-else-if="credit" class="caption__credit">
-      Foto: {{ credit }}<template v-if="publishable === false">. Uso personal, no publicable</template>
+      Foto: {{ credit }}<template v-if="publishable === false">. </template>
     </span>
   </figcaption>
 </template>

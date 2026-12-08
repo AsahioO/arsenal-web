@@ -171,7 +171,7 @@ SFC con `<script setup lang="ts">`, props tipadas con `defineProps<…>()` y `wi
 | `layout/MenuButton` | Botón Menú/Cerrar con `aria-expanded` y `aria-controls` | `expanded`, `controls` |
 | `layout/MenuOverlay` | Menú-cortina a pantalla completa | Ninguna: lee `useMenu` |
 | `editorial/ImageReveal` | Imagen con proporción fija y revelado de cortina; `<picture>` AVIF + WebP | `src`, `alt`, `width`, `height`, `ratio`, `reveal`, `attribution`, `loading`, `srcset`, `avifSrcset`, `sizes`, `focus` (object-position), `fetchpriority`; slots `default` (pie) y `overlay` |
-| `editorial/ImageCaption` | Pie de foto: atribución enlazada (Commons) o `credit` en texto, con «Uso personal, no publicable» si `publishable: false` (Fase 7) | `attribution`, `credit`, `publishable` y slot |
+| `editorial/ImageCaption` | Pie de foto: atribución enlazada (Commons) o `credit` en texto, si `publishable: false` (Fase 7) | `attribution`, `credit`, `publishable` y slot |
 | `editorial/StoryCard` | Pieza de índice editorial | `story`, `to`, `size: 'feature' \| 'standard'`, `ratio`, `layout: 'stack' \| 'side'`, `headingAs` |
 | `editorial/EditorialCard` | Portada con titular sobre foto | `title`, `image`, `to`, `eyebrow`, `standfirst`, `ratio`, `panel`, `accents`, `headingAs` |
 | `football/TeamBadge` | Escudo: local para el Arsenal (`images.escudoArsenal`) y `team.crest` para el resto; sin escudo, distintivo tipográfico con su código | `team`, `tone: 'home' \| 'away'`, `size`, `decorative` |
