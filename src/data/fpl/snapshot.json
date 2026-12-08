@@ -1,0 +1,1540 @@
+{
+ "fetchedAt": "2026-12-04T05:13:19.151Z",
+ "season": "2026/27",
+ "seasonFinished": false,
+ "currentGameweek": 13,
+ "team": "Arsenal",
+ "players": [
+  {
+   "id": 1,
+   "code": 154561,
+   "firstName": "David",
+   "secondName": "Raya Martín",
+   "knownName": "",
+   "position": "Portero",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1995-09-15",
+   "statistics": {
+    "minutes": 1149,
+    "starts": 13,
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 7,
+    "yellowCards": 1,
+    "redCards": 0,
+    "saves": 27
+   }
+  },
+  {
+   "id": 2,
+   "code": 109745,
+   "firstName": "Kepa",
+   "secondName": "Arrizabalaga Revuelta",
+   "knownName": "",
+   "position": "Portero",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1994-10-03",
+   "statistics": {
+    "minutes": 20,
+    "starts": 0,
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 3,
+   "code": 437495,
+   "firstName": "Illan",
+   "secondName": "Meslier",
+   "knownName": "",
+   "position": "Portero",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2000-03-02",
+   "statistics": {
+    "minutes": 0,
+    "starts": 0,
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 4,
+   "code": 226597,
+   "firstName": "Gabriel",
+   "secondName": "dos Santos Magalhães",
+   "knownName": "Gabriel Magalhães",
+   "position": "Defensa",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1997-12-19",
+   "statistics": {
+    "minutes": 1170,
+    "starts": 13,
+    "goals": 1,
+    "assists": 0,
+    "cleanSheets": 7,
+    "yellowCards": 2,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 5,
+   "code": 445122,
+   "firstName": "Jurriën",
+   "secondName": "Timber",
+   "knownName": "Jurriën Timber",
+   "position": "Defensa",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2001-06-17",
+   "statistics": {
+    "minutes": 544,
+    "starts": 5,
+    "goals": 1,
+    "assists": 0,
+    "cleanSheets": 2,
+    "yellowCards": 2,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 6,
+   "code": 462424,
+   "firstName": "William",
+   "secondName": "Saliba",
+   "knownName": "",
+   "position": "Defensa",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2001-03-24",
+   "statistics": {
+    "minutes": 90,
+    "starts": 1,
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "yellowCards": 1,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 7,
+   "code": 499169,
+   "firstName": "Myles",
+   "secondName": "Lewis-Skelly",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2006-09-26",
+   "statistics": {
+    "minutes": 491,
+    "starts": 6,
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 3,
+    "yellowCards": 2,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 8,
+   "code": 466075,
+   "firstName": "Riccardo",
+   "secondName": "Calafiori",
+   "knownName": "",
+   "position": "Defensa",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2002-05-19",
+   "statistics": {
+    "minutes": 902,
+    "starts": 11,
+    "goals": 1,
+    "assists": 2,
+    "cleanSheets": 6,
+    "yellowCards": 1,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 9,
+   "code": 448104,
+   "firstName": "Piero",
+   "secondName": "Hincapié",
+   "knownName": "",
+   "position": "Defensa",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2002-01-09",
+   "statistics": {
+    "minutes": 202,
+    "starts": 1,
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 10,
+   "code": 198869,
+   "firstName": "Benjamin",
+   "secondName": "White",
+   "knownName": "",
+   "position": "Defensa",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1997-10-08",
+   "statistics": {
+    "minutes": 592,
+    "starts": 8,
+    "goals": 0,
+    "assists": 3,
+    "cleanSheets": 5,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 11,
+   "code": 500040,
+   "firstName": "Cristhian",
+   "secondName": "Mosquera",
+   "knownName": "",
+   "position": "Defensa",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2004-06-27",
+   "statistics": {
+    "minutes": 168,
+    "starts": 2,
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 2,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 12,
+   "code": 223340,
+   "firstName": "Bukayo",
+   "secondName": "Saka",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "i",
+   "news": "Thigh injury - Expected back 20 Dec",
+   "birthDate": "2001-09-05",
+   "statistics": {
+    "minutes": 596,
+    "starts": 7,
+    "goals": 3,
+    "assists": 0,
+    "cleanSheets": 4,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 13,
+   "code": 204480,
+   "firstName": "Declan",
+   "secondName": "Rice",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1999-01-14",
+   "statistics": {
+    "minutes": 941,
+    "starts": 11,
+    "goals": 0,
+    "assists": 5,
+    "cleanSheets": 7,
+    "yellowCards": 2,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 14,
+   "code": 232413,
+   "firstName": "Eberechi",
+   "secondName": "Eze",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1998-06-29",
+   "statistics": {
+    "minutes": 421,
+    "starts": 4,
+    "goals": 2,
+    "assists": 1,
+    "cleanSheets": 1,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 15,
+   "code": 184029,
+   "firstName": "Martin",
+   "secondName": "Ødegaard",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1998-12-17",
+   "statistics": {
+    "minutes": 1060,
+    "starts": 13,
+    "goals": 3,
+    "assists": 1,
+    "cleanSheets": 7,
+    "yellowCards": 1,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 16,
+   "code": 248857,
+   "firstName": "Noni",
+   "secondName": "Madueke",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2002-03-10",
+   "statistics": {
+    "minutes": 675,
+    "starts": 7,
+    "goals": 2,
+    "assists": 1,
+    "cleanSheets": 4,
+    "yellowCards": 3,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 17,
+   "code": 195384,
+   "firstName": "Mikel",
+   "secondName": "Merino Zazón",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1996-06-22",
+   "statistics": {
+    "minutes": 338,
+    "starts": 3,
+    "goals": 0,
+    "assists": 1,
+    "cleanSheets": 2,
+    "yellowCards": 2,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 19,
+   "code": 481655,
+   "firstName": "Martín",
+   "secondName": "Zubimendi Ibáñez",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "i",
+   "news": "Hamstring injury - Unknown return date",
+   "birthDate": "1999-02-02",
+   "statistics": {
+    "minutes": 100,
+    "starts": 0,
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 20,
+   "code": 616077,
+   "firstName": "Max",
+   "secondName": "Dowman",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2009-12-31",
+   "statistics": {
+    "minutes": 29,
+    "starts": 0,
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 25,
+   "code": 224117,
+   "firstName": "Viktor",
+   "secondName": "Gyökeres",
+   "knownName": "",
+   "position": "Delantero",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1998-06-04",
+   "statistics": {
+    "minutes": 297,
+    "starts": 2,
+    "goals": 0,
+    "assists": 1,
+    "cleanSheets": 2,
+    "yellowCards": 1,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 26,
+   "code": 219847,
+   "firstName": "Kai",
+   "secondName": "Havertz",
+   "knownName": "",
+   "position": "Delantero",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1999-06-11",
+   "statistics": {
+    "minutes": 916,
+    "starts": 11,
+    "goals": 4,
+    "assists": 1,
+    "cleanSheets": 6,
+    "yellowCards": 1,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 31,
+   "code": 199798,
+   "firstName": "Ezri",
+   "secondName": "Konsa Ngoyo",
+   "knownName": "",
+   "position": "Defensa",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1997-10-23",
+   "statistics": {
+    "minutes": 911,
+    "starts": 10,
+    "goals": 1,
+    "assists": 0,
+    "cleanSheets": 5,
+    "yellowCards": 0,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 452,
+   "code": 208706,
+   "firstName": "Bruno",
+   "secondName": "Guimarães Rodriguez Moura",
+   "knownName": "Bruno Guimarães",
+   "position": "Centrocampista",
+   "availability": "a",
+   "news": "",
+   "birthDate": "1997-11-16",
+   "statistics": {
+    "minutes": 605,
+    "starts": 7,
+    "goals": 2,
+    "assists": 0,
+    "cleanSheets": 4,
+    "yellowCards": 2,
+    "redCards": 0,
+    "saves": 0
+   }
+  },
+  {
+   "id": 557,
+   "code": 439509,
+   "firstName": "Christos",
+   "secondName": "Tzolis",
+   "knownName": "",
+   "position": "Centrocampista",
+   "availability": "a",
+   "news": "",
+   "birthDate": "2002-01-30",
+   "statistics": {
+    "minutes": 601,
+    "starts": 8,
+    "goals": 0,
+    "assists": 2,
+    "cleanSheets": 4,
+    "yellowCards": 2,
+    "redCards": 0,
+    "saves": 0
+   }
+  }
+ ],
+ "matches": [
+  {
+   "id": 1,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Coventry City",
+    "short": "COV",
+    "code": 9
+   },
+   "kickoffTime": "2026-08-21T19:00:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "gameweek": 1
+  },
+  {
+   "id": 20,
+   "homeTeam": {
+    "name": "Aston Villa",
+    "short": "AVL",
+    "code": 7
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-08-31T19:00:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "gameweek": 2
+  },
+  {
+   "id": 29,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Chelsea",
+    "short": "CHE",
+    "code": 8
+   },
+   "kickoffTime": "2026-09-06T15:30:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "gameweek": 3
+  },
+  {
+   "id": 36,
+   "homeTeam": {
+    "name": "Sunderland",
+    "short": "SUN",
+    "code": 56
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-09-12T19:00:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
+   "gameweek": 4
+  },
+  {
+   "id": 42,
+   "homeTeam": {
+    "name": "Brighton",
+    "short": "BHA",
+    "code": 36
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-09-19T14:00:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "gameweek": 5
+  },
+  {
+   "id": 51,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Leeds",
+    "short": "LEE",
+    "code": 2
+   },
+   "kickoffTime": "2026-10-10T11:30:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "gameweek": 6
+  },
+  {
+   "id": 69,
+   "homeTeam": {
+    "name": "Nott'm Forest",
+    "short": "NFO",
+    "code": 17
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-10-18T15:30:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "gameweek": 7
+  },
+  {
+   "id": 71,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Everton",
+    "short": "EVE",
+    "code": 11
+   },
+   "kickoffTime": "2026-10-24T14:00:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "gameweek": 8
+  },
+  {
+   "id": 87,
+   "homeTeam": {
+    "name": "Liverpool",
+    "short": "LIV",
+    "code": 14
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-11-01T16:30:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "gameweek": 9
+  },
+  {
+   "id": 91,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Hull City",
+    "short": "HUL",
+    "code": 88
+   },
+   "kickoffTime": "2026-11-07T15:00:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "gameweek": 10
+  },
+  {
+   "id": 109,
+   "homeTeam": {
+    "name": "Newcastle",
+    "short": "NEW",
+    "code": 4
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-11-21T17:30:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "gameweek": 11
+  },
+  {
+   "id": 111,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Man City",
+    "short": "MCI",
+    "code": 43
+   },
+   "kickoffTime": "2026-11-29T16:30:00Z",
+   "competition": "Premier League",
+   "status": "finished",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "gameweek": 12
+  },
+  {
+   "id": 123,
+   "homeTeam": {
+    "name": "Brentford",
+    "short": "BRE",
+    "code": 94
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-12-02T20:15:00Z",
+   "competition": "Premier League",
+   "status": "provisional",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "gameweek": 13
+  },
+  {
+   "id": 140,
+   "homeTeam": {
+    "name": "Spurs",
+    "short": "TOT",
+    "code": 6
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-12-06T16:30:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 14
+  },
+  {
+   "id": 141,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Bournemouth",
+    "short": "BOU",
+    "code": 91
+   },
+   "kickoffTime": "2026-12-13T14:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 15
+  },
+  {
+   "id": 151,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Man Utd",
+    "short": "MUN",
+    "code": 1
+   },
+   "kickoffTime": "2026-12-20T16:30:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 16
+  },
+  {
+   "id": 163,
+   "homeTeam": {
+    "name": "Crystal Palace",
+    "short": "CRY",
+    "code": 31
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-12-27T19:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 17
+  },
+  {
+   "id": 175,
+   "homeTeam": {
+    "name": "Fulham",
+    "short": "FUL",
+    "code": 54
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2026-12-30T19:30:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 18
+  },
+  {
+   "id": 181,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Ipswich Town",
+    "short": "IPS",
+    "code": 40
+   },
+   "kickoffTime": "2027-01-02T15:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 19
+  },
+  {
+   "id": 191,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Brentford",
+    "short": "BRE",
+    "code": 94
+   },
+   "kickoffTime": "2027-01-05T19:30:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 20
+  },
+  {
+   "id": 206,
+   "homeTeam": {
+    "name": "Hull City",
+    "short": "HUL",
+    "code": 88
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2027-01-16T15:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 21
+  },
+  {
+   "id": 211,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Newcastle",
+    "short": "NEW",
+    "code": 4
+   },
+   "kickoffTime": "2027-01-23T17:30:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 22
+  },
+  {
+   "id": 228,
+   "homeTeam": {
+    "name": "Man City",
+    "short": "MCI",
+    "code": 43
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2027-01-31T16:30:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 23
+  },
+  {
+   "id": 231,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Liverpool",
+    "short": "LIV",
+    "code": 14
+   },
+   "kickoffTime": "2027-02-06T15:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 24
+  },
+  {
+   "id": 247,
+   "homeTeam": {
+    "name": "Ipswich Town",
+    "short": "IPS",
+    "code": 40
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2027-02-10T20:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 25
+  },
+  {
+   "id": 251,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Fulham",
+    "short": "FUL",
+    "code": 54
+   },
+   "kickoffTime": "2027-02-20T15:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 26
+  },
+  {
+   "id": 268,
+   "homeTeam": {
+    "name": "Man Utd",
+    "short": "MUN",
+    "code": 1
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2027-02-27T15:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 27
+  },
+  {
+   "id": 271,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Crystal Palace",
+    "short": "CRY",
+    "code": 31
+   },
+   "kickoffTime": "2027-03-03T20:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 28
+  },
+  {
+   "id": 283,
+   "homeTeam": {
+    "name": "Chelsea",
+    "short": "CHE",
+    "code": 8
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2027-03-13T15:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 29
+  },
+  {
+   "id": 291,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Sunderland",
+    "short": "SUN",
+    "code": 56
+   },
+   "kickoffTime": "2027-03-20T15:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 30
+  },
+  {
+   "id": 304,
+   "homeTeam": {
+    "name": "Coventry City",
+    "short": "COV",
+    "code": 9
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2027-04-10T14:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 31
+  },
+  {
+   "id": 311,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Aston Villa",
+    "short": "AVL",
+    "code": 7
+   },
+   "kickoffTime": "2027-04-17T14:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 32
+  },
+  {
+   "id": 322,
+   "homeTeam": {
+    "name": "Bournemouth",
+    "short": "BOU",
+    "code": 91
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2027-04-24T14:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 33
+  },
+  {
+   "id": 331,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Spurs",
+    "short": "TOT",
+    "code": 6
+   },
+   "kickoffTime": "2027-05-01T14:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 34
+  },
+  {
+   "id": 346,
+   "homeTeam": {
+    "name": "Leeds",
+    "short": "LEE",
+    "code": 2
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2027-05-08T14:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 35
+  },
+  {
+   "id": 351,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Nott'm Forest",
+    "short": "NFO",
+    "code": 17
+   },
+   "kickoffTime": "2027-05-15T14:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 36
+  },
+  {
+   "id": 364,
+   "homeTeam": {
+    "name": "Everton",
+    "short": "EVE",
+    "code": 11
+   },
+   "awayTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "kickoffTime": "2027-05-23T14:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 37
+  },
+  {
+   "id": 371,
+   "homeTeam": {
+    "name": "Arsenal",
+    "short": "ARS",
+    "code": 3
+   },
+   "awayTeam": {
+    "name": "Brighton",
+    "short": "BHA",
+    "code": 36
+   },
+   "kickoffTime": "2027-05-30T15:00:00Z",
+   "competition": "Premier League",
+   "status": "scheduled",
+   "gameweek": 38
+  }
+ ],
+ "photos": [
+  {
+   "code": 154561,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 109745,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 437495,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 226597,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 445122,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 462424,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 499169,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 466075,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 448104,
+   "widths": [
+    220
+   ]
+  },
+  {
+   "code": 198869,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 500040,
+   "widths": [
+    220
+   ]
+  },
+  {
+   "code": 223340,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 204480,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 232413,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 184029,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 248857,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 195384,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 481655,
+   "widths": [
+    220
+   ]
+  },
+  {
+   "code": 616077,
+   "widths": [
+    220
+   ]
+  },
+  {
+   "code": 224117,
+   "widths": [
+    220
+   ]
+  },
+  {
+   "code": 219847,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 199798,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 208706,
+   "widths": [
+    240,
+    400
+   ]
+  },
+  {
+   "code": 439509,
+   "widths": [
+    240,
+    400
+   ]
+  }
+ ],
+ "badges": [
+  {
+   "code": 3,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 9,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 7,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 8,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 56,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 36,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 2,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 17,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 11,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 14,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 88,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 4,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 43,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 94,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 6,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 91,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 1,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 31,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 54,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  },
+  {
+   "code": 40,
+   "widths": [
+    50,
+    100,
+    200
+   ]
+  }
+ ]
+}
