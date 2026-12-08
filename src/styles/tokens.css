@@ -1,0 +1,83 @@
+/*
+ * Tokens de DESIGN.md (§3 paleta, §4 tipografía, §5 retícula y espaciado).
+ * Un token nuevo se documenta primero en DESIGN.md y después se añade aquí.
+ *
+ * Breakpoints (las custom properties no funcionan dentro de @media, así que se escriben literales):
+ *   480px  ajustes tipográficos menores
+ *   768px  tablet   (8 columnas)
+ *   1024px laptop   (12 columnas)
+ *   1440px desktop  (12 columnas)
+ * Los mismos valores viven en src/animations/tokens.ts (MEDIA) para gsap.matchMedia.
+ */
+:root {
+  /* Paleta */
+  --c-red: #db0007;
+  --c-red-deep: #9c001b;
+  --c-blue: #063672;
+  --c-ivory: #f5f1e9;
+  --c-black: #151515;
+  --c-ivory-muted: #a4a29d;
+  --c-black-muted: #545350;
+  --c-line-dark: rgb(245 241 233 / 0.16);
+  --c-line-light: rgb(21 21 21 / 0.14);
+
+  /* Familias */
+  --ff-display: 'Archivo Variable', 'Archivo Fallback', sans-serif;
+  --ff-text: 'Atkinson Hyperlegible Next Variable', 'Atkinson Fallback', system-ui, sans-serif;
+  --ff-gothic: 'Grenze Gotisch Variable', serif;
+
+  /* Escala fluida (375 → 1440) */
+  --fs-mega: clamp(6rem, 1.6rem + 18.8vw, 18.5rem);
+  --fs-display: clamp(3.75rem, 1.5rem + 9.6vw, 10rem);
+  --fs-h2: clamp(2.5rem, 1.6rem + 3.8vw, 5rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --fs-lead: clamp(1.1875rem, 1.05rem + 0.6vw, 1.5rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+  --fs-small: 0.875rem;
+
+  --lh-display: 0.86;
+  --lh-display-accents: 0.98;
+  --lh-body: 1.55;
+  --lh-small: 1.4;
+  --measure: 66ch;
+
+  /* Espaciado (base 4px) */
+  --sp-1: 0.25rem;  /* 4 */
+  --sp-2: 0.5rem;   /* 8 */
+  --sp-3: 0.75rem;  /* 12 */
+  --sp-4: 1rem;     /* 16 */
+  --sp-5: 1.5rem;   /* 24 */
+  --sp-6: 2rem;     /* 32 */
+  --sp-7: 3rem;     /* 48 */
+  --sp-8: 4rem;     /* 64 */
+  --sp-9: 6rem;     /* 96 */
+  --sp-10: 8rem;    /* 128 */
+  --sp-11: 12rem;   /* 192 */
+  --section-pad: clamp(6rem, 4rem + 8vw, 12rem);
+
+  /*
+   * Movimiento para transiciones CSS (estados simples, DESIGN.md §9). Son los mismos valores de
+   * src/animations/tokens.ts (MOTION.md §2), traducidos a cubic-bezier; si cambian, en los dos sitios.
+   */
+  --ease-ui: cubic-bezier(0.25, 0.46, 0.45, 0.94);       /* power2.out */
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);         /* expo.out */
+  --dur-xs: 0.2s;
+  --dur-s: 0.45s;
+
+  /* Retícula: móvil por defecto */
+  --cols: 4;
+  --gutter: 16px;
+  --margin: 20px;
+}
+
+@media (min-width: 768px) {
+  :root { --cols: 8; --gutter: 24px; --margin: 40px; }
+}
+
+@media (min-width: 1024px) {
+  :root { --cols: 12; --gutter: 24px; --margin: 56px; }
+}
+
+@media (min-width: 1440px) {
+  :root { --cols: 12; --gutter: 32px; --margin: 80px; }
+}

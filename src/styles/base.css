@@ -1,0 +1,228 @@
+/* Reset mínimo, superficies, retícula y reglas tipográficas de DESIGN.md. Los componentes viven en src/components. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/*
+ * Scroll sin barra en todo el sitio: la retícula llega al borde real de la ventana,
+ * sin el gutter que el scrollbar nativo reserva. Rueda, teclado, Lenis y foco siguen igual;
+ * solo se oculta el indicador. El selector universal cubre también los scrollers internos
+ * (p. ej. MenuOverlay).
+ */
+* {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Edge legacy */
+}
+
+*::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+:root {
+  --bg: var(--c-black);
+  --fg: var(--c-ivory);
+  --muted: var(--c-ivory-muted);
+  --line: var(--c-line-dark);
+}
+
+/* Bloqueo de scroll con el menú abierto; cubre también el caso sin Lenis (reduced-motion). */
+:root:has(dialog.menu[open]) {
+  overflow: hidden;
+}
+
+body {
+  min-height: 100svh;
+  background: var(--c-black);
+  color: var(--c-ivory);
+  font-family: var(--ff-text);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+p {
+  max-width: var(--measure);
+  text-wrap: pretty;
+}
+
+a {
+  color: inherit;
+}
+
+/* Foco: 2px + offset 3px, nunca animado. El color lo fija la superficie. */
+:focus-visible {
+  outline: 2px solid var(--focus, var(--c-ivory));
+  outline-offset: 3px;
+  transition: none;
+}
+
+/*
+ * Superficies: ritmo oscuro/claro; azul solo en Legado.
+ * --bg y --fg son alias de la paleta para que un componente pueda invertir el contraste
+ * (botón secundario en hover) sin conocer la superficie.
+ */
+.s-dark,
+.s-light,
+.s-blue,
+.s-red {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.s-dark {
+  --bg: var(--c-black);
+  --fg: var(--c-ivory);
+  --muted: var(--c-ivory-muted);
+  --line: var(--c-line-dark);
+  --focus: var(--c-ivory);
+}
+
+.s-light {
+  --bg: var(--c-ivory);
+  --fg: var(--c-black);
+  --muted: var(--c-black-muted);
+  --line: var(--c-line-light);
+  --focus: var(--c-black);
+}
+
+.s-blue {
+  --bg: var(--c-blue);
+  --fg: var(--c-ivory);
+  --muted: var(--c-ivory-muted);
+  --line: var(--c-line-dark);
+  --focus: var(--c-ivory);
+}
+
+.s-red {
+  --bg: var(--c-red);
+  --fg: var(--c-ivory);
+  --muted: var(--c-ivory);
+  --line: var(--c-line-dark);
+  --focus: var(--c-ivory);
+}
+
+/*
+ * Retícula: columnas nombradas full | content. Cada columna de contenido abre una línea "col",
+ * así "imagen en 2 / 9" se escribe grid-column: col 2 / col 9, y hasta el final, col 9 / content-end.
+ */
+.grid {
+  display: grid;
+  grid-template-columns:
+    [full-start] calc(var(--margin) - var(--gutter))
+    [content-start] repeat(var(--cols), [col] minmax(0, 1fr))
+    [content-end] calc(var(--margin) - var(--gutter))
+    [full-end];
+  column-gap: var(--gutter);
+}
+
+.grid > * {
+  grid-column: content;
+}
+
+.grid > .full {
+  grid-column: full;
+}
+
+/* Display: titulares, hero, nombres de jugador, dorsales y reloj. */
+.display {
+  font-family: var(--ff-display);
+  font-weight: 900;
+  font-variation-settings: 'wdth' 62;
+  line-height: var(--lh-display);
+  letter-spacing: -0.005em;
+  text-transform: uppercase;
+}
+
+/* Display en varias líneas con tildes (DESIGN.md §4). */
+.display--accents {
+  line-height: var(--lh-display-accents);
+}
+
+.gothic {
+  font-family: var(--ff-gothic);
+  font-size: max(3rem, var(--fs-h2));
+  font-weight: 400;
+}
+
+.nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/*
+ * Enlace estirado: el título enlazado de una tarjeta cubre toda la tarjeta (que debe ser position: relative).
+ * Un solo enlace por tarjeta, nombre accesible = el título.
+ */
+.card-link {
+  text-decoration: none;
+}
+
+.card-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Cabecera de las páginas internas (Fase 7): etiqueta, h1 display y entradilla. El padding superior deja sitio a la cabecera fija. */
+.page-head {
+  row-gap: var(--sp-5);
+  padding-block: calc(var(--section-pad) + var(--sp-7)) var(--sp-8);
+}
+
+.page-head > :is(h1, .page-head__lead) {
+  grid-column: content;
+}
+
+@media (min-width: 1024px) {
+  .page-head > .page-head__lead {
+    grid-column: col 1 / col 8;
+  }
+}

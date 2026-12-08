@@ -1,0 +1,50 @@
+/*
+ * Solo subset latin (incluye tildes y ñ). Se declaran a mano en vez de importar el CSS
+ * de @fontsource para no empaquetar latin-ext ni vietnamese. La gótica vive en gothic.css
+ * y solo la carga la vista de Legado.
+ *
+ * Fallbacks métricos (Fase 3, DESIGN.md §4): Arial reescalada para ocupar lo mismo que la webfont
+ * mientras carga y evitar CLS. Medido en Chromium con el texto de muestra en español:
+ * size-adjust = ancho webfont / ancho Arial; ascent/descent = métrica webfont / size-adjust.
+ * Liberation Sans es métricamente compatible con Arial, así que vale el mismo cálculo en Linux.
+ */
+@font-face {
+  font-family: 'Archivo Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  src: url('@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Display: Archivo 900 wdth 62 frente a Arial Bold. */
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('Arial');
+  font-weight: 100 900;
+  size-adjust: 70.9%;
+  ascent-override: 124%;
+  descent-override: 29.6%;
+  line-gap-override: 0%;
+}
+
+/* Texto: Atkinson Hyperlegible Next 400 frente a Arial. */
+@font-face {
+  font-family: 'Atkinson Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+  font-weight: 100 900;
+  size-adjust: 99.5%;
+  ascent-override: 98.5%;
+  descent-override: 32.2%;
+  line-gap-override: 0%;
+}
