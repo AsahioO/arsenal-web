@@ -13,16 +13,6 @@ import { nextMatch, pending, postponed, results, upcoming } from '../services/pr
 import { revealItems } from '../animations/reveal'
 import { gsap } from '../animations/gsap'
 
-/**
- * /partidos (DESIGN.md §7). Todo sale de FPL, así que solo hay Premier League (se dice en la entradilla).
- * Cuatro listas separadas, sin mezclar programados con resultados:
- * - En juego o pendientes de actualizar (hora pasada sin datos de inicio en el snapshot);
- * - Próximos (con reloj para el primero; nunca uno con la hora pasada);
- * - Aplazados o sin fecha;
- * - Resultados (final o provisional, rotulados).
- * `now` se fija al montar y se renueva cuando el reloj llega a cero: el partido pasa de «próximo» a «pendiente».
- * Las horas se muestran en la zona horaria del navegador (formatKickoff).
- */
 const fpl = useFpl()
 const now = ref(Date.now())
 const next = computed(() => nextMatch(fpl.matches.value, now.value))
